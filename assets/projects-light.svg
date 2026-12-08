@@ -1,0 +1,38 @@
+<svg width="800" height="180" viewBox="0 0 800 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .section-title { font-family: 'JetBrains Mono', monospace, sans-serif; font-size: 14px; font-weight: bold; fill: #2e7de9; }
+    .card-bg { fill: #e1e2e7; stroke: #c8d3f5; stroke-width: 1; }
+    .proj-title { font-family: 'JetBrains Mono', monospace, sans-serif; font-size: 14px; font-weight: bold; fill: #2e7de9; }
+    .proj-desc { font-family: 'JetBrains Mono', monospace, sans-serif; font-size: 11px; fill: #3760bf; }
+    .proj-lang { font-family: 'JetBrains Mono', monospace, sans-serif; font-size: 10px; fill: #9854f6; }
+  </style>
+
+  <!-- Section Title -->
+  <text x="5" y="20" class="section-title">⛩️ // featured works</text>
+
+  <!-- Render Cards -->
+  <g transform="translate(0, 35)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="240" height="135" rx="10" class="card-bg"/>
+        <text x="16" y="32" class="proj-title">shido (始動)</text>
+        <text x="16" y="60" class="proj-desc">Ultra-minimalist Neo-Japanese ASCII</text>
+        <text x="16" y="78" class="proj-desc"> browser startpage</text>
+        <text x="16" y="112" class="proj-lang">▸ HTML / JS / Web Components</text>
+      </g>
+      <g transform="translate(255, 0)">
+        <rect width="240" height="135" rx="10" class="card-bg"/>
+        <text x="16" y="32" class="proj-title">dotfiles</text>
+        <text x="16" y="60" class="proj-desc">Modular Arch Linux &amp; WSL environmen</text>
+        <text x="16" y="78" class="proj-desc">t configs</text>
+        <text x="16" y="112" class="proj-lang">▸ Fish / Starship / Neovim</text>
+      </g>
+      <g transform="translate(510, 0)">
+        <rect width="240" height="135" rx="10" class="card-bg"/>
+        <text x="16" y="32" class="proj-title">Kriziaa</text>
+        <text x="16" y="60" class="proj-desc">Categorized personal dashboard with</text>
+        <text x="16" y="78" class="proj-desc"> dynamic links</text>
+        <text x="16" y="112" class="proj-lang">▸ HTML / CSS / LocalStorage</text>
+      </g>
+  </g>
+</svg>

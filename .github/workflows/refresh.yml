@@ -1,0 +1,29 @@
+name: Auto Render Profile SVGs
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Berjalan otomatis tiap tengah malam
+  workflow_dispatch: # Tombol manual trigger di GitHub UI
+  push:
+    branches: [main] # Berjalan otomatis setiap kamu melakukan push ke branch main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Render SVGs
+        run: node scripts/render.mjs
+
+      - name: Commit & Push updated SVGs
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-render profile SVGs" && git push)

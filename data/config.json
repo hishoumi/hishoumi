@@ -1,0 +1,49 @@
+{
+  "username": "hishoumi",
+  "name": "日昇海",
+  "subtitle": "minimalist system craft & web environments",
+  "motto": "「 始動と美のために 」 — Built for minimalism, aesthetics, and clean environments.",
+  "theme": {
+    "dark": {
+      "bg": "#1a1b26",
+      "cardBg": "#24283b",
+      "primary": "#7aa2f7",
+      "accent": "#bb9af7",
+      "text": "#a9b1d6",
+      "subtext": "#565f89",
+      "border": "#414868"
+    },
+    "light": {
+      "bg": "#e1e2e7",
+      "cardBg": "#d5d6db",
+      "primary": "#2e7de9",
+      "accent": "#9854f6",
+      "text": "#3760bf",
+      "subtext": "#6172b6",
+      "border": "#c8d3f5"
+    }
+  },
+  "stats": [
+    { "label": "OS / WM", "value": "Arch Linux / Hyprland" },
+    { "label": "Shell", "value": "Fish + Starship" },
+    { "label": "Editor", "value": "Neovim / VS Code" },
+    { "label": "Focus", "value": "Shidō Startpage" }
+  ],
+  "projects": [
+    {
+      "title": "shido (始動)",
+      "desc": "Ultra-minimalist Neo-Japanese ASCII browser startpage",
+      "lang": "HTML / JS / Web Components"
+    },
+    {
+      "title": "dotfiles",
+      "desc": "Modular Arch Linux & WSL environment configs",
+      "lang": "Fish / Starship / Neovim"
+    },
+    {
+      "title": "Kriziaa",
+      "desc": "Categorized personal dashboard with dynamic links",
+      "lang": "HTML / CSS / LocalStorage"
+    }
+  ]
+}
